@@ -10,7 +10,7 @@ import plotly.graph_objects as go
 import requests
 import streamlit as st
 
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://human-mental-health-score.onrender.com"
 
 PLATFORMS = ["Facebook", "LinkedIn", "Instagram", "Snapchat", "Twitter", "YouTube",
              "TikTok", "LINE", "KakaoTalk", "VKontakte", "WhatsApp", "WeChat"]
